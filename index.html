@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f8fa" />
+    <title>SENSSELabs — Imaging workspace</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="theme.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Main navigation">
+        <a class="brand" href="#home" aria-label="SENSSELabs home">
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40" role="presentation"><circle class="brand-halo" cx="20" cy="20" r="18"/><path class="brand-wing" d="M17.5 10.8c-2.4-1.4-4-.2-6.2.1L3 11.4c.8 2.7 2.3 3.4 4.1 3.1.6 2.2 2.4 2.7 4 1.8 1 2 2.7 2 4 .8.7 1.3 2 1.5 3.4.6zm5 0c2.4-1.4 4-.2 6.2.1l8.3.5c-.8 2.7-2.3 3.4-4.1 3.1-.6 2.2-2.4 2.7-4 1.8-1 2-2.7 2-4 .8-.7 1.3-2 1.5-3.4.6z"/><path class="brand-staff" d="M20 5.6v30M17.7 8.2h4.6"/><path class="brand-serpent brand-serpent-left" d="M18 14.6c-8.8-2.1-10.1 4.3-4 6.5 5.1 1.8 13.1 2.1 10.7 6.3-1.6 2.8-7.3 2.1-9.4 4.8-2.4 3.1.7 5.1 4.4 4.1"/><path class="brand-serpent brand-serpent-right" d="M22 14.6c8.8-2.1 10.1 4.3 4 6.5-5.1 1.8-13.1 2.1-10.7 6.3 1.6 2.8 7.3 2.1 9.4 4.8 2.4 3.1-.7 5.1-4.4 4.1"/><circle class="brand-staff-cap" cx="20" cy="5.4" r="2.2"/></svg></span>
+          <span>SENSSE<span class="brand-light">LABS</span></span>
+        </a>
+        <div class="workspace-switcher">
+          <div class="workspace-avatar">N</div>
+          <div class="workspace-copy"><strong>Northside Imaging</strong><span>Clinical workspace</span></div>
+          <span class="chevron">⌄</span>
+        </div>
+        <div class="nav-label">WORKSPACE</div>
+        <nav class="nav-list">
+          <a class="nav-item active" href="#studies"><span class="nav-icon">▦</span>Studies<span class="nav-count">12</span></a>
+          <a class="nav-item" href="#viewer"><span class="nav-icon">◉</span>3D viewer</a>
+          <a class="nav-item" href="#activity"><span class="nav-icon">◷</span>Activity</a>
+        </nav>
+        <div class="sidebar-bottom">
+          <div class="storage-card"><div class="storage-heading"><span>Storage</span><span>68%</span></div><div class="storage-track"><i></i></div><small>136 GB of 200 GB used</small></div>
+          <a class="nav-item" href="#help"><span class="nav-icon">?</span>Help center</a>
+          <div class="profile"><div class="profile-avatar">AM</div><div><strong>Alex Morgan</strong><span>Administrator</span></div><span class="more">···</span></div>
+        </div>
+      </aside>
+
+      <main class="main-content" id="home">
+        <header class="topbar"><div class="breadcrumbs"><span>Workspace</span><b>/</b><strong>Studies</strong></div><div class="top-actions"><span class="secure-label"><i></i> Secure workspace</span><button class="icon-button" aria-label="Notifications">♧<em></em></button><div class="top-avatar">AM</div></div></header>
+        <section class="page-content" id="studies">
+          <div class="page-heading"><div><div class="eyebrow">IMAGING WORKSPACE <span>·</span> MONDAY, OCTOBER 21</div><h1>Your studies</h1><p>Manage imaging studies and explore them in 3D.</p></div><button class="primary-button" id="upload-trigger"><span>＋</span> New study</button></div>
+          <section class="welcome-panel"><div class="welcome-copy"><span class="welcome-tag"><i></i> WORKSPACE READY</span><h2>See the full picture.</h2><p>Bring your imaging into one workspace. Upload a study to begin preparing it for 3D exploration.</p><button class="light-button" id="welcome-upload">Upload a study <span>↗</span></button></div><div class="scan-art" aria-hidden="true"><div class="scan-orbit orbit-one"></div><div class="scan-orbit orbit-two"></div><div class="scan-orbit orbit-three"></div><div class="scan-core"><div class="scan-shape"></div></div><span class="scan-dot dot-a"></span><span class="scan-dot dot-b"></span><span class="scan-dot dot-c"></span><span class="scan-caption">VOLUME VIEW <b>·</b> PREVIEW</span></div><div class="welcome-index">01 <span>/</span> 03</div></section>
+          <div class="stats-row"><div class="stat-card"><span class="stat-label">TOTAL STUDIES</span><div class="stat-value">12 <small>studies</small></div><span class="stat-note"><i class="mini-dot blue"></i> Across your workspace</span></div><div class="stat-card"><span class="stat-label">READY TO VIEW</span><div class="stat-value">8 <small>studies</small></div><span class="stat-note"><i class="mini-dot green"></i> Available in 3D viewer</span></div><div class="stat-card"><span class="stat-label">PROCESSING</span><div class="stat-value">2 <small>studies</small></div><span class="stat-note"><i class="mini-dot amber"></i> Usually takes a few minutes</span></div><div class="stat-card muted-stat"><span class="stat-label">THIS MONTH</span><div class="stat-value">+4 <small>new studies</small></div><span class="stat-note">Compared to last month</span></div></div>
+          <section class="anatomy-section"><div class="section-heading"><div><h2>Explore anatomy</h2><p>Open a sample 3D study to preview viewer controls.</p></div><span class="demo-badge">DEMO STUDIES</span></div><div class="anatomy-grid"><button class="anatomy-card lung-card" data-anatomy="lungs"><span class="anatomy-visual lungs-visual"><i class="lung lung-left"></i><i class="lung lung-right"></i><i class="trachea"></i></span><span class="anatomy-info"><strong>Thorax · Lungs</strong><small>CT volume · 184 slices</small></span><span class="anatomy-open">Open viewer ↗</span></button><button class="anatomy-card brain-card" data-anatomy="brain"><span class="anatomy-visual brain-visual"><i></i></span><span class="anatomy-info"><strong>Brain · Axial MRI</strong><small>MR volume · 136 slices</small></span><span class="anatomy-open">Open viewer ↗</span></button><button class="anatomy-card heart-card" data-anatomy="heart"><span class="anatomy-visual heart-visual"><i></i></span><span class="anatomy-info"><strong>Cardiac · CTA</strong><small>CT angiography · 220 slices</small></span><span class="anatomy-open">Open viewer ↗</span></button></div></section>
+          <section class="studies-section"><div class="section-heading"><div><h2>Recent studies</h2><p>Your imaging studies, all in one place.</p></div><button class="text-button">View all <span>→</span></button></div><div class="table-toolbar"><div class="search-box"><span>⌕</span><input id="study-search" type="search" placeholder="Search studies..." aria-label="Search studies" /></div><button class="filter-button">☷ <span>Filter</span><b>⌄</b></button><div class="view-toggle"><button class="selected" aria-label="List view">☰</button><button aria-label="Grid view">▦</button></div></div>
+            <div class="study-table-wrap"><table class="study-table"><thead><tr><th>STUDY</th><th>MODALITY</th><th>DATE ADDED</th><th>STATUS</th><th></th></tr></thead><tbody id="study-rows"></tbody></table><div class="empty-state" id="empty-state" hidden>No studies match your search.</div></div><div class="table-footer"><span>Showing <b id="visible-count">4</b> of 12 studies</span><button>‹</button><button class="page-current">1</button><button>2</button><button>3</button><span>…</span><button>›</button></div>
+          </section>
+          <footer class="page-footer"><span>© 2025 SENSSELabs</span><div><a href="#privacy">Privacy</a><a href="#support">Support</a><span>Version 0.1.0</span></div></footer>
+        </section>
+      </main>
+    </div>
+    <input id="file-input" type="file" accept=".dcm,.dicom,.zip,.nii,.nii.gz" multiple hidden />
+    <div class="dialog-layer" id="dialog-layer" hidden></div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
